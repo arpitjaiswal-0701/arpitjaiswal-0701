@@ -34,7 +34,7 @@ Built for my own desk. The public ones are MIT-licensed; the rest stay private.
 <!-- tools:end -->
 
 <!-- activity:start -->
-**Active on 12 of the last 90 days:** 31 commits, issues and reviews across 1 repository. *as of 2026-12-25*
+**Active on 11 of the last 90 days:** 29 commits, issues and reviews across 1 repository. *as of 2026-12-29*
 <!-- activity:end -->
 
 <!-- releases:start -->
